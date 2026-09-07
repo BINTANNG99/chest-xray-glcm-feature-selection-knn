@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials and local configuration
+.env
+.env.*
+kaggle.json
+.kaggle/
+
+# Downloaded dataset
+chest_xray/
+data/
+
+# Regenerable feature exports
+train_features.csv
+test_features.csv
+train_features.xlsx
+test_features.xlsx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

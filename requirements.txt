@@ -1,0 +1,9 @@
+kaggle
+kagglehub
+matplotlib
+numpy
+opencv-python
+openpyxl
+pandas
+scikit-image
+scikit-learn
