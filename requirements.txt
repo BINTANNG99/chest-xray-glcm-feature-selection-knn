@@ -1,0 +1,8 @@
+kagglehub
+numpy
+opencv-python
+pandas
+scikit-image
+scikit-learn
+tqdm
+openpyxl
