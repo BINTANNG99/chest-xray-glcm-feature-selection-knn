@@ -155,3 +155,11 @@ Urutan yang paling masuk akal adalah menjalankan notebook eksplorasi 24 fitur te
 5. scikit-learn. `RFE` documentation. https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.RFE.html
 6. scikit-learn. `KNeighborsClassifier` documentation. https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html
 7. scikit-learn. `GridSearchCV` documentation. https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/chest-xray-pneumonia-glcm-classification`](https://github.com/BINTANNG99/chest-xray-glcm-feature-selection-knn/tree/merged/chest-xray-pneumonia-glcm-classification), formerly `BINTANNG99/chest-xray-pneumonia-glcm-classification`
+- [`merged/pneumonia-glcm-knn-classification`](https://github.com/BINTANNG99/chest-xray-glcm-feature-selection-knn/tree/merged/pneumonia-glcm-knn-classification), formerly `BINTANNG99/pneumonia-glcm-knn-classification`
+- [`merged/pneumonia-glcm-svm`](https://github.com/BINTANNG99/chest-xray-glcm-feature-selection-knn/tree/merged/pneumonia-glcm-svm), formerly `BINTANNG99/pneumonia-glcm-svm`
